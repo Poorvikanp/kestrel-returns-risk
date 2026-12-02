@@ -1,0 +1,58 @@
+{
+ "val_2026Q2": {
+  "n": 2126,
+  "base_rate": 0.11523988711194733,
+  "auc": 0.7869760982542937,
+  "pr_auc": 0.41430473328895573,
+  "precision_top10pct": 0.4339622641509434,
+  "recall_top10pct": 0.37551020408163266,
+  "accuracy_at_0_5": 0.8927563499529633,
+  "accuracy_always_no": 0.8847601128880527
+ },
+ "economics_Q2": {
+  "break_even_p": 0.11180124223602485,
+  "orders": 2126,
+  "returns": 245,
+  "return_cost_rs": 281750,
+  "call_if_p_above_be": {
+   "calls": 670,
+   "returns_in_called": 164,
+   "net_saving_rs": 35860.0
+  },
+  "call_top20pct": {
+   "calls": 425,
+   "returns_in_called": 131,
+   "net_saving_rs": 33602.5
+  },
+  "call_everyone": {
+   "calls": 2126,
+   "net_saving_rs": 2942.5
+  },
+  "hold_top10pct": {
+   "held": 212,
+   "returns_in_held": 92,
+   "non_returners_held": 120,
+   "expected_cancellations_of_held": 25.4
+  }
+ },
+ "val_2026Q1": {
+  "n": 2126,
+  "base_rate": 0.11618062088428975,
+  "auc": 0.7756192996102242,
+  "pr_auc": 0.400748758202812,
+  "precision_top10pct": 0.4339622641509434,
+  "recall_top10pct": 0.3724696356275304,
+  "accuracy_at_0_5": 0.8936970837253058,
+  "accuracy_always_no": 0.8838193791157103
+ },
+ "val_2025Q4": {
+  "n": 2082,
+  "base_rate": 0.10806916426512968,
+  "auc": 0.7682343086220308,
+  "pr_auc": 0.3445754224847545,
+  "precision_top10pct": 0.375,
+  "recall_top10pct": 0.3466666666666667,
+  "accuracy_at_0_5": 0.8952929875120077,
+  "accuracy_always_no": 0.8919308357348703
+ }
+}

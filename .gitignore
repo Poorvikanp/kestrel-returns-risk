@@ -1,0 +1,4 @@
+data/
+*.csv
+!predictions.csv
+__pycache__/
